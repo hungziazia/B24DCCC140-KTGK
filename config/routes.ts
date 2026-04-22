@@ -36,6 +36,12 @@
 		component: './RandomUser',
 		icon: 'ArrowsAltOutlined',
 	},
+	{
+		path: '/employee',
+		name: 'Employee',
+		component: './employee',
+		icon: 'UserOutlined',
+	},
 
 	// DANH MUC HE THONG
 	// {
